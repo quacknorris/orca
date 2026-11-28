@@ -44,7 +44,7 @@ import {
 import { selectPendingWorktreeCreationKeys } from './pending-worktree-creation-keys'
 import { selectEphemeralVmHostLifecycles } from '@/store/slices/ephemeral-vm/ephemeral-vm-lifecycle'
 
-export function createSidebarHostOptionsSelector() {
+function createSidebarHostOptionsSelector() {
   let inputs: readonly unknown[] = []
   let result: SidebarHostOption[] = []
   return (
